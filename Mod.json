@@ -1,0 +1,9 @@
+{
+  "geode": "6.2.0",
+  "gd": { "android": "2.2091" },
+  "id": "bro.menu-cube",
+  "name": "Menu Cube",
+  "version": "v1.0.0",
+  "developer": "bro",
+  "description": "Cube in menu"
+}
